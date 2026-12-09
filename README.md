@@ -50,3 +50,4 @@ Digitalização, 200 páginas, encadernação simples:
 - Desconto de 20% = R$ 176,00
 - Adicional = R$ 15,00
 - **Total: R$ 191,00**
+- ## exercício da faculdade uninter
